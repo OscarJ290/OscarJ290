@@ -4,7 +4,7 @@
 </p>
 <p align="center">
   <a href="mailto:ojviga@gmail.com">ojviga@gmail.com</a> ·
-  <a href="https://www.upwork.com/freelancers/oscarvillaga">Upwork</a>
+  <a href="https://www.upwork.com/freelancers/~011b6cee0c55e2de09">Upwork</a>
 </p>
 
 ---
